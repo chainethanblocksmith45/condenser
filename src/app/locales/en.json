@@ -43,6 +43,9 @@
     "logout": "Logout",
     "memo": "Memo",
     "mute": "Mute",
+    "myblog": "My blog",
+    "mycomments": "My comments",
+    "myreplies": "Replies to me",
     "new": "new",
     "newer": "Newer",
     "next": "Next",
@@ -235,6 +238,7 @@
     "app_center": "Steemit App Center",
     "api_docs": "Steemit API Docs",
     "bluepaper": "Steem Bluepaper",
+    "smt_whitepaper": "SMT Whitepaper",
     "whitepaper": "Steem Whitepaper",
     "intro_tagline": "Money talks",
     "intro_paragraph": "Your voice is worth something. Join the community that pays you to post and curate high quality content."
@@ -478,7 +482,7 @@
     "images_were_hidden_due_to_low_ratings": "Images were hidden due to low ratings."
   },
   "postsummary_jsx": {
-    "resteemed": "Resteemed",
+    "resteemed": "resteemed",
     "resteemed_by": "Resteemed by",
     "reveal_it": "Reveal this post",
     "adjust_your": "adjust your",
